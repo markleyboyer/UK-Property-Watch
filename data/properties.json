@@ -950,6 +950,48 @@
    "lat": 52.4975,
    "lon": -7.067,
    "geo": "locality"
+  },
+  {
+   "id": "wigfair-isaf-st-asaph",
+   "name": "Wigfair Isaf",
+   "place": "Lower Denbigh Road, St Asaph, Denbighshire, Wales (LL17)",
+   "price": "£975,000",
+   "status": "For sale · checked 3 Dec 2026",
+   "date": "December 2026",
+   "summary": "Grade II listed 18th-century manor house (origins 1708), 6 bed, c.3 acres of formal gardens: four box-hedged lawns, pergola, woodland glen with footbridge, pond, Victorian greenhouse, grass tennis court; 7.47-acre paddock available separately. Fisher German, ref ADZ260011.",
+   "fish": "Approx. one mile of single-bank fishing on the River Elwy as advertised (sea trout, brown trout, salmon and sea trout runs); title unverified",
+   "rail": "Not stated on listing; check nearest stations (Rhyl / Abergele & Pensarn)",
+   "risks": "Fishing rights as advertised only; 7.47-acre paddock extra; confirm rail distance",
+   "score": "",
+   "link": "https://www.rightmove.co.uk/properties/171149414",
+   "image_hint": "",
+   "thumb": "",
+   "thumb_source": "",
+   "check": {},
+   "lat": 53.257,
+   "lon": -3.442,
+   "geo": "locality"
+  },
+  {
+   "id": "clydegrove-house-crossford",
+   "name": "Clydegrove House",
+   "place": "Clyde Grove, Crossford, Carluke, South Lanarkshire (ML8 5WN)",
+   "price": "Offers over £850,000",
+   "status": "Under offer · checked 3 Dec 2026",
+   "date": "December 2026",
+   "summary": "Georgian-style house c.1810, 5 bed, 1.5 acres of private landscaped gardens with terraces and trees; c.200 m of River Clyde bank, decked terrace over the river. Rettie, ref TCW260082. Kept as a comparable.",
+   "fish": "No fishing rights stated on listing; river frontage only",
+   "rail": "Not stated; Lanark c.5 miles",
+   "risks": "Under offer; listing gives no listed-building designation; extra land by separate negotiation",
+   "score": "",
+   "link": "https://www.rettie.co.uk/property-sale/tcw260082",
+   "image_hint": "",
+   "thumb": "",
+   "thumb_source": "",
+   "check": {},
+   "lat": 55.7167,
+   "lon": -3.8025,
+   "geo": "locality"
   }
  ]
 }
