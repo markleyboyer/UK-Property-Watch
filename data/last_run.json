@@ -1,23 +1,22 @@
 {
- "at": "2026-12-31T05:21Z",
+ "at": "2027-01-01T05:24Z",
  "stats": {
   "pages_ok": 28,
   "pages_gone": 5,
-  "pages_blocked": 8,
+  "pages_blocked": 9,
   "pages_error": 0,
-  "thumbs_new": 1,
-  "thumbs_kept": 35,
-  "thumbs_missing": 5
+  "thumbs_new": 0,
+  "thumbs_kept": 36,
+  "thumbs_missing": 6
  },
  "notes": [
   "dinhams-bridge: image failed https://media.onthemarket.com/properties/17233820/1500392310/image-0-1024x1024.j (HTTPError: 403 Client Error: Forbidden for url: https://media.onthemark)",
   "dinhams-bridge: NO THUMBNAIL (blocked)",
   "boat-road: image failed https://media.rightmove.co.uk/dir/93k/92309/170096261/92309_33932920_IMG_00_0000 (HTTPError: 404 Client Error: Not Found for url: https://media.rightmove)",
   "new-mill: NO THUMBNAIL (blocked)",
-  "old-mill: image failed https://secure.gravatar.com/avatar/aa02d226b2c5bd5aab43cd660e0fd847ab9f01d654a9d (ValueError: file too small (18389 bytes))",
-  "old-mill: image failed https://mccartneys.co.uk/wp-content/uploads/2025/04/WEL250083_41.jpg (UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x7ff65abd)",
   "barcheston-mill: NO THUMBNAIL (ok)",
   "wigfair-isaf-st-asaph: NO THUMBNAIL (gone)",
-  "rindleford-mill-pool-house: NO THUMBNAIL (gone)"
+  "rindleford-mill-pool-house: NO THUMBNAIL (gone)",
+  "teddington-cottage-inistioge: NO THUMBNAIL (blocked)"
  ]
 }
